@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogos</title>
+</head>
+<body>
+
+    <h1>Jogos da Copa ⚽</h1>
+
+    {% for jogo in jogos %}
+
+        <div>
+            <h3>
+                {{ jogo[1] }}
+                <input type="number" name="jogo1" id="">
+                x
+                <input type="number" name="jogo2" id="">
+                {{ jogo[2] }}
+            </h3>
+
+            <p>{{ jogo[3]}}</p>
+        </div>
+
+        <hr>
+
+    {% endfor %}
+
+    <a href="adicionar-jogo.html">Adicionar Jogo</a>
+</body>
+</html>
